@@ -1,0 +1,13 @@
+{
+  "name": "devops-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for DevOps pipeline demo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo 'Running simple dummy test...' && exit 0" 
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
